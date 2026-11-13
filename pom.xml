@@ -4,7 +4,7 @@
 
     <groupId>indie.avishek3</groupId>
     <artifactId>java-parent-project</artifactId>
-    <version>0.1.0</version>
+    <version>0.1.1</version>
 
     <name>java-parent-project</name>
 
@@ -48,6 +48,22 @@
 
     <build>
         <pluginManagement>
+            <plugin>
+                <artifactId>maven-antrun-plugin</artifactId>
+                <version>3.2.0</version>
+            </plugin>
+            <plugin>
+                <artifactId>maven-assembly-plugin</artifactId>
+                <version>3.8.0</version>
+            </plugin>
+            <plugin>
+                <artifactId>maven-dependency-plugin</artifactId>
+                <version>3.11.0</version>
+            </plugin>
+            <plugin>
+                <artifactId>maven-release-plugin</artifactId>
+                <version>3.3.1</version>
+            </plugin>
             <plugins>
                 <plugin>
                     <artifactId>maven-clean-plugin</artifactId>
