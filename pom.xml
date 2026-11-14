@@ -4,7 +4,7 @@
 
     <groupId>indie.avishek3</groupId>
     <artifactId>java-parent-project</artifactId>
-    <version>0.1.2</version>
+    <version>1.0.0</version>
     <packaging>pom</packaging>
     <name>java-parent-project</name>
     <description>Parent project for all my Java projects.</description>
