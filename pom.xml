@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>java-parent-project</artifactId>
-    <version>1.0.2</version>
+    <version>1.0.3</version>
     <packaging>pom</packaging>
     <name>java-parent-project</name>
     <description>Parent project for all my Java projects.</description>
@@ -21,4 +21,14 @@
             <version>1.0.0</version>
         </dependency>
     </dependencies>
+
+    <build>
+        <plugins>
+            <plugin>
+                <groupId>org.codehaus.mojo</groupId>
+                <artifactId>exec-maven-plugin</artifactId>
+                <version>3.7.0</version>
+            </plugin>
+        </plugins>
+    </build>
 </project>
