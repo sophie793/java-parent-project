@@ -5,11 +5,11 @@
     <parent>
         <groupId>indie.dev.avishek</groupId>
         <artifactId>java-super-pom</artifactId>
-        <version>1.0.0</version>
+        <version>1.0.1</version>
     </parent>
 
     <artifactId>java-parent-project</artifactId>
-    <version>1.0.3</version>
+    <version>1.0.4</version>
     <packaging>pom</packaging>
     <name>java-parent-project</name>
     <description>Parent project for all my Java projects.</description>
