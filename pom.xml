@@ -9,7 +9,7 @@
     </parent>
 
     <artifactId>java-parent-project</artifactId>
-    <version>1.0.6</version>
+    <version>1.0.7</version>
     <packaging>pom</packaging>
     <name>java-parent-project</name>
     <description>Parent project for all my Java projects.</description>
@@ -30,8 +30,8 @@
                 <version>3.7.0</version>
             </plugin>
             <plugin>
-                <artifactId>maven-jar-plugin</artifactId>
-                <version>3.5.1</version>
+                <artifactId>maven-shade-plugin</artifactId>
+                <version>3.6.2</version>
             </plugin>
         </plugins>
     </build>
