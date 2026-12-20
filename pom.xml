@@ -16,9 +16,9 @@
 
     <dependencies>
         <dependency>
-            <groupId>indie.dev.avishek</groupId>
+            <groupId>indie.dev.sophie</groupId>
             <artifactId>bad-math</artifactId>
-            <version>1.0.0</version>
+            <version>1.0.1</version>
         </dependency>
     </dependencies>
 
