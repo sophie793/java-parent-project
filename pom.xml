@@ -12,7 +12,8 @@
     <version>1.0.7</version>
     <packaging>pom</packaging>
     <name>java-parent-project</name>
-    <description>Parent project for all my Java projects.</description>
+    <description>A Java project.</description>
+    <url>https://github.com/sophie793</url>
 
     <dependencies>
         <dependency>
@@ -28,10 +29,6 @@
                 <groupId>org.codehaus.mojo</groupId>
                 <artifactId>exec-maven-plugin</artifactId>
                 <version>3.7.0</version>
-            </plugin>
-            <plugin>
-                <artifactId>maven-shade-plugin</artifactId>
-                <version>3.6.2</version>
             </plugin>
         </plugins>
     </build>
